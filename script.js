@@ -1,4 +1,3 @@
-// Substitua pelo WhatsApp real da Thyfane com DDD (ex.: 5521999999999)
 const WHATSAPP_NUMERO = "5521999999999";
 
 const servicoEl = document.getElementById("servico");
